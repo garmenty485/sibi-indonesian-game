@@ -1,0 +1,597 @@
+{
+  "schemaVersion": 1,
+  "grade": 3,
+  "levelLabel": "Kelas 3",
+  "book": {
+    "title": "Bahasa Indonesia: Kawan Seiring",
+    "edition": "Edisi Revisi, 2025",
+    "author": "Gantino Habibi, S. Nailul Muna Aljamaliah",
+    "isbn": "978-634-00-3315-1 (jil.3 PDF)",
+    "source": "https://static-sc.cloudapp.web.id/content/pdf/bukuteks/kurikulum21/Indonesia_BS_KLS_III_Revv.pdf (SIBI mirror copy of the official book)",
+    "sibi": "https://buku.kemendikdasmen.go.id/katalog/bahasa-indonesia-kawan-seiring-untuk-sdmi-kelas-iii-edisi-revisi"
+  },
+  "babs": [
+    {
+      "id": "sd3-bab1",
+      "grade": 3,
+      "bab": 1,
+      "title": "Kawan Seiring",
+      "titleZh": "同行的朋友",
+      "pages": "1-48",
+      "tujuanPembelajaran": "Setelah mempelajari bab ini, kamu akan dapat menemukan ide pokok dan pendukung dari teks eksposisi. Kamu juga akan dapat menemukan kosakata baru dalam sebuah teks eksposisi. Selain itu, kamu akan dapat menceritakan kembali isi sebuah teks eksposisi. Kamu juga akan dapat menulis kalimat dengan menggunakan tanda baca yang tepat.",
+      "theme": "友誼與清潔衛生：Amel、Citra、Elisa 的友情；說明文介紹洗手、刷牙、垃圾分類。",
+      "languageFocus": [
+        "teks eksposisi（說明文）",
+        "ide pokok 與 ide pendukung",
+        "makna denotatif（字面義）",
+        "tanda baca：titik, koma, tanya, seru",
+        "huruf kapital：句首、人名與稱謂、星期與城市名"
+      ],
+      "vocabulary": [
+        {
+          "id": "sahabat",
+          "zh": "摯友",
+          "syllables": "sa-ha-bat",
+          "source": "textbook"
+        },
+        {
+          "id": "pertemanan",
+          "zh": "友誼",
+          "syllables": "per-te-ma-nan",
+          "source": "textbook"
+        },
+        {
+          "id": "persahabatan",
+          "zh": "友誼",
+          "syllables": "per-sa-ha-ba-tan",
+          "source": "textbook"
+        },
+        {
+          "id": "kompak",
+          "zh": "團結的、合拍的",
+          "syllables": "kom-pak",
+          "source": "textbook"
+        },
+        {
+          "id": "teks eksposisi",
+          "zh": "說明文",
+          "syllables": "teks ek-spo-si-si",
+          "source": "textbook"
+        },
+        {
+          "id": "ide pokok",
+          "zh": "主旨、段落大意",
+          "syllables": "i-de po-kok",
+          "source": "textbook"
+        },
+        {
+          "id": "ide pendukung",
+          "zh": "輔助想法 idea（輔助想法）",
+          "syllables": "i-de pen-du-kung",
+          "source": "textbook"
+        },
+        {
+          "id": "sampah organik",
+          "zh": "有機垃圾",
+          "syllables": "sam-pah or-ga-nik",
+          "source": "textbook"
+        },
+        {
+          "id": "sampah anorganik",
+          "zh": "無機垃圾",
+          "syllables": "sam-pah a-nor-ga-nik",
+          "source": "textbook"
+        },
+        {
+          "id": "memilah",
+          "zh": "分類",
+          "syllables": "me-mi-lah",
+          "source": "textbook"
+        },
+        {
+          "id": "tertata",
+          "zh": "排列整齊的",
+          "syllables": "ter-ta-ta",
+          "source": "textbook"
+        },
+        {
+          "id": "huruf kapital",
+          "zh": "大寫字母",
+          "syllables": "hu-ruf ka-pi-tal",
+          "source": "textbook"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "Amel, Citra, dan Elisa adalah teman yang sangat baik.",
+          "zh": "Amel、Citra 和 Elisa 是非常要好的朋友。",
+          "syllables": "a-mel cit-ra dan e-li-sa a-da-lah te-man yang sa-ngat ba-ik",
+          "source": "textbook"
+        },
+        {
+          "id": "Sahabat adalah teman yang selalu ada untuk kita.",
+          "zh": "摯友是總是陪伴在我們身邊的朋友。",
+          "syllables": "sa-ha-bat a-da-lah te-man yang se-la-lu a-da un-tuk ki-ta",
+          "source": "textbook"
+        },
+        {
+          "id": "Kelas 3A adalah kelas yang bersih dan rapi.",
+          "zh": "3A 班是個乾淨整齊的班級。",
+          "syllables": "ke-las 3a a-da-lah ke-las yang ber-sih dan ra-pi",
+          "source": "textbook"
+        },
+        {
+          "id": "Memiliki teman yang baik sangat penting dalam kehidupan sehari-hari.",
+          "zh": "擁有好朋友在日常生活中非常重要。",
+          "syllables": "me-mi-li-ki te-man yang ba-ik sa-ngat pen-ting da-lam ke-hi-du-pan se-ha-ri-ha-ri",
+          "source": "textbook"
+        },
+        {
+          "id": "Gosok gigimu dua kali sehari, yaitu setelah sarapan dan sebelum tidur.",
+          "zh": "每天刷兩次牙，也就是早餐後和睡前。",
+          "syllables": "go-sok gi-gi-mu du-a ka-li se-ha-ri ya-i-tu se-te-lah sa-ra-pan dan se-be-lum ti-dur",
+          "source": "textbook"
+        }
+      ],
+      "sections": [
+        {
+          "code": "A",
+          "title": "Teman Baik Amel",
+          "titleZh": "Amel 的好朋友"
+        },
+        {
+          "code": "B",
+          "title": "Bersih-Bersih",
+          "titleZh": "打掃清潔"
+        },
+        {
+          "code": "C",
+          "title": "Persahabatan",
+          "titleZh": "友誼"
+        },
+        {
+          "code": "D",
+          "title": "Liburan di Rumah Nenek",
+          "titleZh": "在奶奶家度假"
+        }
+      ]
+    },
+    {
+      "id": "sd3-bab2",
+      "grade": 3,
+      "bab": 2,
+      "title": "Yuk, Berpendapat!",
+      "titleZh": "來表達意見吧！",
+      "pages": "49-94",
+      "tujuanPembelajaran": "Setelah mempelajari bab ini, kamu akan dapat memahami informasi dari teks argumentasi. Kamu juga dapat menemukan kosakata baru dalam sebuah teks argumentasi. Selain itu, kamu juga akan dapat mengemukakan pendapat secara lisan dengan intonasi yang sesuai. Kamu juga akan dapat menceritakan kembali isi dari teks argumentasi. Kamu akan dapat menulis teks argumentasi sederhana dengan menggunakan kata yang bermakna denotatif.",
+      "theme": "表達意見：Safa 愛閱讀、足球或游泳的辯論、傳統遊戲、情緒詞、自製情緒小字典。",
+      "languageFocus": [
+        "teks argumentasi（議論文：意見＋理由）",
+        "pendapat 與 intonasi",
+        "KBBI 線上字典查詞",
+        "makna denotatif",
+        "句型：Menurut saya, … karena … / Saya setuju karena …"
+      ],
+      "vocabulary": [
+        {
+          "id": "pendapat",
+          "zh": "意見",
+          "syllables": "pen-da-pat",
+          "source": "textbook"
+        },
+        {
+          "id": "teks argumentasi",
+          "zh": "議論文",
+          "syllables": "teks ar-gu-men-ta-si",
+          "source": "textbook"
+        },
+        {
+          "id": "alasan",
+          "zh": "理由",
+          "syllables": "a-la-san",
+          "source": "textbook"
+        },
+        {
+          "id": "setuju",
+          "zh": "同意",
+          "syllables": "se-tu-ju",
+          "source": "textbook"
+        },
+        {
+          "id": "kegemaran",
+          "zh": "喜好",
+          "syllables": "ke-ge-ma-ran",
+          "source": "textbook"
+        },
+        {
+          "id": "kamus",
+          "zh": "字典",
+          "syllables": "ka-mus",
+          "source": "textbook"
+        },
+        {
+          "id": "emosi",
+          "zh": "情緒",
+          "syllables": "e-mo-si",
+          "source": "textbook"
+        },
+        {
+          "id": "empati",
+          "zh": "同理心",
+          "syllables": "em-pa-ti",
+          "source": "textbook"
+        },
+        {
+          "id": "intonasi",
+          "zh": "語調",
+          "syllables": "in-to-na-si",
+          "source": "textbook"
+        },
+        {
+          "id": "bahagia",
+          "zh": "快樂",
+          "syllables": "ba-ha-gi-a",
+          "source": "textbook"
+        },
+        {
+          "id": "cemas",
+          "zh": "焦慮",
+          "syllables": "ce-mas",
+          "source": "textbook"
+        },
+        {
+          "id": "bangga",
+          "zh": "自豪",
+          "syllables": "bang-ga",
+          "source": "textbook"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "Safa lebih suka membaca buku daripada menonton TV.",
+          "zh": "比起看電視，Safa 更喜歡讀書。",
+          "syllables": "sa-fa le-bih su-ka mem-ba-ca bu-ku da-ri-pa-da me-non-ton tv",
+          "source": "textbook"
+        },
+        {
+          "id": "Menurutku, bermain sepak bola itu olahraga yang paling seru!",
+          "zh": "我覺得踢足球是最刺激的運動！",
+          "syllables": "me-nu-rut-ku ber-ma-in se-pak bo-la i-tu o-lah-ra-ga yang pa-ling se-ru",
+          "source": "textbook"
+        },
+        {
+          "id": "Teks argumentasi adalah teks yang berisi pendapat seseorang disertai alasannya.",
+          "zh": "議論文是包含某人意見及其理由的文章。",
+          "syllables": "teks ar-gu-men-ta-si a-da-lah teks yang be-ri-si pen-da-pat se-se-o-rang di-ser-tai a-la-san-nya",
+          "source": "textbook"
+        },
+        {
+          "id": "Saya suka buah. Menurut saya, makan buah lebih baik daripada makan permen karena buah menyehatkan.",
+          "zh": "我喜歡水果。我認為吃水果比吃糖果好，因為水果有益健康。",
+          "syllables": "sa-ya su-ka bu-ah me-nu-rut sa-ya ma-kan bu-ah le-bih ba-ik da-ri-pa-da ma-kan per-men ka-re-na bu-ah me-nye-hat-kan",
+          "source": "textbook"
+        },
+        {
+          "id": "Saya lebih suka gunung karena udaranya yang sejuk.",
+          "zh": "我比較喜歡山，因為那裡空氣涼爽。",
+          "syllables": "sa-ya le-bih su-ka gu-nung ka-re-na u-da-ra-nya yang se-juk",
+          "source": "textbook"
+        }
+      ],
+      "sections": [
+        {
+          "code": "A",
+          "title": "Kegemaranku",
+          "titleZh": "我的喜好"
+        },
+        {
+          "code": "B",
+          "title": "Petualangan Kata",
+          "titleZh": "詞語探險"
+        },
+        {
+          "code": "C",
+          "title": "Perasaanku",
+          "titleZh": "我的感受"
+        },
+        {
+          "code": "D",
+          "title": "Kamus Buatanku",
+          "titleZh": "我自製的字典"
+        }
+      ]
+    },
+    {
+      "id": "sd3-bab3",
+      "grade": 3,
+      "bab": 3,
+      "title": "Pribadi yang Hebat",
+      "titleZh": "了不起的人",
+      "pages": "95-140",
+      "tujuanPembelajaran": "Setelah mempelajari bab ini, kamu akan dapat memahami informasi dan pesan dalam cerita inspiratif. Kamu juga akan dapat menceritakan kembali isi cerita inspiratif. Kamu juga dapat menulis cerita inspiratif. Selain itu, kamu akan dapat berpendapat dalam diskusi.",
+      "theme": "勵志故事：Ken 與 Alif、Kartini、Bintang 愛書；討論禮儀；寫自己的勵志故事。",
+      "languageFocus": [
+        "cerita inspiratif（勵志故事）",
+        "unsur cerita：tema, tokoh, alur, latar, amanat",
+        "informasi 與 pesan",
+        "kalimat tunggal：SPOK / SPPel",
+        "kalimat aktif (me-/ber-) vs pasif (di-)",
+        "tata cara diskusi（討論禮儀）"
+      ],
+      "vocabulary": [
+        {
+          "id": "cerita inspiratif",
+          "zh": "勵志故事",
+          "syllables": "ce-ri-ta in-spi-ra-tif",
+          "source": "textbook"
+        },
+        {
+          "id": "pesan",
+          "zh": "訊息、寓意",
+          "syllables": "pe-san",
+          "source": "textbook"
+        },
+        {
+          "id": "amanat",
+          "zh": "寓意、主旨",
+          "syllables": "a-ma-nat",
+          "source": "textbook"
+        },
+        {
+          "id": "tokoh",
+          "zh": "角色",
+          "syllables": "to-koh",
+          "source": "textbook"
+        },
+        {
+          "id": "alur",
+          "zh": "情節",
+          "syllables": "a-lur",
+          "source": "textbook"
+        },
+        {
+          "id": "latar",
+          "zh": "背景",
+          "syllables": "la-tar",
+          "source": "textbook"
+        },
+        {
+          "id": "tema",
+          "zh": "主題",
+          "syllables": "te-ma",
+          "source": "textbook"
+        },
+        {
+          "id": "pejuang",
+          "zh": "鬥士、奮鬥者",
+          "syllables": "pe-ju-ang",
+          "source": "textbook"
+        },
+        {
+          "id": "pantang menyerah",
+          "zh": "不屈不撓",
+          "syllables": "pan-tang me-nye-rah",
+          "source": "textbook"
+        },
+        {
+          "id": "diskusi",
+          "zh": "討論",
+          "syllables": "dis-ku-si",
+          "source": "textbook"
+        },
+        {
+          "id": "kalimat aktif",
+          "zh": "主動句",
+          "syllables": "ka-li-mat ak-tif",
+          "source": "textbook"
+        },
+        {
+          "id": "kalimat pasif",
+          "zh": "被動句",
+          "syllables": "ka-li-mat pa-sif",
+          "source": "textbook"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "Ken dan Alif sudah lama bersahabat.",
+          "zh": "Ken 和 Alif 是多年的好朋友。",
+          "syllables": "ken dan a-lif su-dah la-ma ber-sa-ha-bat",
+          "source": "textbook"
+        },
+        {
+          "id": "Kartini adalah anak Bupati Jepara.",
+          "zh": "Kartini 是 Jepara 縣長的女兒。",
+          "syllables": "kar-ti-ni a-da-lah a-nak bu-pa-ti je-pa-ra",
+          "source": "textbook"
+        },
+        {
+          "id": "Kita tidak boleh menyerah saat menghadapi masalah.",
+          "zh": "遇到問題時我們不能放棄。",
+          "syllables": "ki-ta ti-dak bo-leh me-nye-rah sa-at meng-ha-da-pi ma-sa-lah",
+          "source": "textbook"
+        },
+        {
+          "id": "Bintang membaca buku.",
+          "zh": "Bintang 讀書。（主動句）",
+          "syllables": "bin-tang mem-ba-ca bu-ku",
+          "source": "textbook"
+        },
+        {
+          "id": "Buku dibaca oleh Bintang.",
+          "zh": "書被 Bintang 讀。（被動句）",
+          "syllables": "bu-ku di-ba-ca o-leh bin-tang",
+          "source": "textbook"
+        }
+      ],
+      "sections": [
+        {
+          "code": "A",
+          "title": "Petualangan Ken dan Alif",
+          "titleZh": "Ken 和 Alif 的冒險"
+        },
+        {
+          "code": "B",
+          "title": "Semangat Si Pantang Menyerah",
+          "titleZh": "永不放棄的精神"
+        },
+        {
+          "code": "C",
+          "title": "Bintang Inspirasiku",
+          "titleZh": "我的勵志之星"
+        },
+        {
+          "code": "D",
+          "title": "Tulis Ceritamu",
+          "titleZh": "寫下你的故事"
+        }
+      ]
+    },
+    {
+      "id": "sd3-bab4",
+      "grade": 3,
+      "bab": 4,
+      "title": "Menyelamatkan Lingkungan",
+      "titleZh": "拯救環境",
+      "pages": "141-190",
+      "tujuanPembelajaran": "Setelah mempelajari bab ini, kamu akan dapat menjawab pertanyaan dari dongeng yang kamu baca. Kamu dapat memahami ide pokok, ide pendukung, dan informasi dalam dongeng. Kamu dapat menanggapi diskusi tentang dongeng sederhana sesuai tata cara yang sudah dipelajari pada bab sebelumnya. Kamu dapat menceritakan kembali isi dongeng. Kamu juga mampu menulis dongeng.",
+      "theme": "環保童話：〈Penyelamat Sungai Mahakam〉、〈Istana Pembawa Bencana〉、有聲童話；寫自己的童話。",
+      "languageFocus": [
+        "dongeng（童話，虛構）vs cerita inspiratif",
+        "pesan dalam dongeng",
+        "kata ajaib 與 santun（禮貌）",
+        "kalimat berita, tanya, perintah",
+        "kalimat langsung 與 tanda petik（引號）",
+        "urutan kejadian：awal, tengah, akhir"
+      ],
+      "vocabulary": [
+        {
+          "id": "dongeng",
+          "zh": "童話",
+          "syllables": "do-ngeng",
+          "source": "textbook"
+        },
+        {
+          "id": "pesut",
+          "zh": "伊洛瓦底江豚",
+          "syllables": "pe-sut",
+          "source": "textbook"
+        },
+        {
+          "id": "limbah",
+          "zh": "廢棄物、廢水",
+          "syllables": "lim-bah",
+          "source": "textbook"
+        },
+        {
+          "id": "tercemar",
+          "zh": "被污染的",
+          "syllables": "ter-ce-mar",
+          "source": "textbook"
+        },
+        {
+          "id": "murung",
+          "zh": "悶悶不樂的",
+          "syllables": "mu-rung",
+          "source": "textbook"
+        },
+        {
+          "id": "istana",
+          "zh": "宮殿",
+          "syllables": "is-ta-na",
+          "source": "textbook"
+        },
+        {
+          "id": "jemawa",
+          "zh": "傲慢的",
+          "syllables": "je-ma-wa",
+          "source": "textbook"
+        },
+        {
+          "id": "erosi",
+          "zh": "侵蝕",
+          "syllables": "e-ro-si",
+          "source": "textbook"
+        },
+        {
+          "id": "reboisasi",
+          "zh": "重新造林",
+          "syllables": "re-bo-i-sa-si",
+          "source": "textbook"
+        },
+        {
+          "id": "santun",
+          "zh": "有禮貌的",
+          "syllables": "san-tun",
+          "source": "textbook"
+        },
+        {
+          "id": "kalimat langsung",
+          "zh": "直接引語",
+          "syllables": "ka-li-mat lang-sung",
+          "source": "textbook"
+        },
+        {
+          "id": "tanda petik",
+          "zh": "引號",
+          "syllables": "tan-da pe-tik",
+          "source": "textbook"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "Elok, si burung enggang, sedang bingung.",
+          "zh": "犀鳥 Elok 正感到困惑。",
+          "syllables": "e-lok si bu-rung eng-gang se-dang bi-ngung",
+          "source": "textbook"
+        },
+        {
+          "id": "“Maaf, Elok, kita tidak bisa bertemu di tempat biasa lagi,” ujar Poppi.",
+          "zh": "「對不起，Elok，我們不能再在老地方見面了。」Poppi 說。",
+          "syllables": "ma-af e-lok ki-ta ti-dak bi-sa ber-te-mu di tem-pat bi-a-sa la-gi u-jar pop-pi",
+          "source": "textbook"
+        },
+        {
+          "id": "“Tolong hentikan penebangan hutan itu, Ayahanda!",
+          "zh": "「父王，請停止砍伐那片森林！」",
+          "syllables": "to-long hen-ti-kan pe-ne-ba-ngan hu-tan i-tu a-ya-han-da",
+          "source": "textbook"
+        },
+        {
+          "id": "Jangan buang sampah sembarangan!",
+          "zh": "不要亂丟垃圾！",
+          "syllables": "ja-ngan bu-ang sam-pah sem-ba-rang-an",
+          "source": "textbook"
+        },
+        {
+          "id": "Ayo kita bersihkan jalan kampung ini!",
+          "zh": "我們來打掃這條村子的路吧！",
+          "syllables": "a-yo ki-ta ber-sih-kan ja-lan kam-pung i-ni",
+          "source": "textbook"
+        }
+      ],
+      "sections": [
+        {
+          "code": "A",
+          "title": "Sahabat Sungai Mahakam",
+          "titleZh": "馬哈坎河的朋友"
+        },
+        {
+          "code": "B",
+          "title": "Istana yang Membawa Bencana",
+          "titleZh": "帶來災難的宮殿"
+        },
+        {
+          "code": "C",
+          "title": "Dengarkan Dongeng Seru",
+          "titleZh": "聆聽精彩童話"
+        },
+        {
+          "code": "D",
+          "title": "Dongengku, Karyaku",
+          "titleZh": "我的童話，我的作品"
+        }
+      ]
+    }
+  ]
+}

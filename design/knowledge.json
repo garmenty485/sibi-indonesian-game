@@ -1,0 +1,25 @@
+{
+  "rules": [
+    {
+      "id": "K1",
+      "statement": "印尼文拼音節（suku kata）是 SD1 識讀基礎",
+      "mechanism": "音節積木拼字與逐音節 TTS 高亮"
+    },
+    {
+      "id": "K2",
+      "statement": "每 Bab 的 languageFocus 必須反映在練習題提示中",
+      "mechanism": "學習階段顯示語言重點；綜合關含重點相關題"
+    },
+    {
+      "id": "K3",
+      "statement": "禮貌用語與標點等語法點在二年級起加強",
+      "mechanism": "句子填空與聽音選句"
+    },
+    {
+      "id": "K4",
+      "statement": "三年級說明／議論／勵志／童話文體",
+      "mechanism": "A–D 小節標籤與主旨相關題目"
+    }
+  ],
+  "source": "SIBI Kurikulum Merdeka Bahasa Indonesia BS Kelas I–III Edisi Revisi"
+}

@@ -1,0 +1,992 @@
+{
+  "schemaVersion": 1,
+  "grade": 1,
+  "levelLabel": "Kelas 1",
+  "book": {
+    "title": "Bahasa Indonesia: Aku Bisa!",
+    "edition": "Edisi Revisi, 2023",
+    "author": "Sofie Dewayani",
+    "isbn": "978-623-118-362-0 (jil.1 PDF)",
+    "source": "https://repositori.kemendikdasmen.go.id/35871/1/Bahasa_Indonesia_BS_KLS_I_Rev.pdf",
+    "sibi": "https://buku.kemendikdasmen.go.id/katalog/bahasa-indonesia-aku-bisa-untuk-sd-mi-kelas-i-edisi-revisi"
+  },
+  "babs": [
+    {
+      "id": "sd1-bab1",
+      "grade": 1,
+      "bab": 1,
+      "title": "Bunyi Apa?",
+      "titleZh": "那是什麼聲音？",
+      "pages": "1-26",
+      "tujuanPembelajaran": "Kalian dapat menyimak cerita yang dibacakan guru. Kalian juga dapat berkenalan dengan teman baru.",
+      "theme": "聲音與周遭：聽故事〈Bola Boni〉、認識字母表與大小寫、拼讀 ba/bi/bu/be/bo、自我介紹名片、模仿動物叫聲、五官。",
+      "languageFocus": [
+        "字母 A–Z 的大小寫（huruf kapital dan huruf kecil）",
+        "拼音節：b-o-l-a → bo-la → bola",
+        "suku kata ba-, bi-, bu-, be-, bo-",
+        "聽辨聲音：動物叫聲、大聲／小聲",
+        "自我介紹：Halo, namaku …"
+      ],
+      "vocabulary": [
+        {
+          "id": "bunyi",
+          "zh": "聲音",
+          "syllables": "bu-nyi",
+          "source": "textbook"
+        },
+        {
+          "id": "bola",
+          "zh": "球",
+          "syllables": "bo-la",
+          "source": "textbook"
+        },
+        {
+          "id": "biru",
+          "zh": "藍色",
+          "syllables": "bi-ru",
+          "source": "textbook"
+        },
+        {
+          "id": "batu",
+          "zh": "石頭",
+          "syllables": "ba-tu",
+          "source": "textbook"
+        },
+        {
+          "id": "basah",
+          "zh": "濕的",
+          "syllables": "ba-sah",
+          "source": "textbook"
+        },
+        {
+          "id": "buku",
+          "zh": "書",
+          "syllables": "bu-ku",
+          "source": "textbook"
+        },
+        {
+          "id": "baju",
+          "zh": "衣服",
+          "syllables": "ba-ju",
+          "source": "textbook"
+        },
+        {
+          "id": "balok",
+          "zh": "積木",
+          "syllables": "ba-lok",
+          "source": "textbook"
+        },
+        {
+          "id": "bebek",
+          "zh": "鴨子",
+          "syllables": "be-bek",
+          "source": "textbook"
+        },
+        {
+          "id": "burung",
+          "zh": "鳥",
+          "syllables": "bu-rung",
+          "source": "textbook"
+        },
+        {
+          "id": "sibuk",
+          "zh": "忙碌的",
+          "syllables": "si-buk",
+          "source": "textbook"
+        },
+        {
+          "id": "nama",
+          "zh": "名字",
+          "syllables": "na-ma",
+          "source": "textbook"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "Duk! Duk! Bunyi apa itu?",
+          "zh": "咚！咚！那是什麼聲音？",
+          "syllables": "duk duk bu-nyi a-pa i-tu",
+          "source": "textbook"
+        },
+        {
+          "id": "Itu bola Boni.",
+          "zh": "那是 Boni 的球。",
+          "syllables": "i-tu bo-la bo-ni",
+          "source": "textbook"
+        },
+        {
+          "id": "Bola Boni biru.",
+          "zh": "Boni 的球是藍色的。",
+          "syllables": "bo-la bo-ni bi-ru",
+          "source": "textbook"
+        },
+        {
+          "id": "Halo, namaku Boni.",
+          "zh": "哈囉，我叫 Boni。",
+          "syllables": "ha-lo na-ma-ku bo-ni",
+          "source": "textbook"
+        },
+        {
+          "id": "Aku melihat dengan mataku.",
+          "zh": "我用我的眼睛看。",
+          "syllables": "a-ku me-li-hat de-ngan ma-ta-ku",
+          "source": "textbook"
+        }
+      ]
+    },
+    {
+      "id": "sd1-bab2",
+      "grade": 1,
+      "bab": 2,
+      "title": "Ayo, Bermain!",
+      "titleZh": "來玩吧！",
+      "pages": "27-54",
+      "tujuanPembelajaran": "Kalian dapat menyanyi dan menirukan gerakan. Kalian juga dapat membaca dan menulis suku kata yang diawali dengan huruf ‘h’ dan ‘c.’",
+      "theme": "安全地玩：聽故事、唱〈Kalau kau suka hati〉、讀驚嘆句與疑問句、學 h/c 開頭音節、故事〈Caca Bisa〉（學騎腳踏車）。",
+      "languageFocus": [
+        "suku kata ha-, hi-, hu-, he-, ho- 與 huruf c",
+        "tanda seru (!) 用於禁止／命令句；tanda tanya (?) 用於疑問句",
+        "朗讀語調（intonasi）",
+        "順序詞：Pertama-tama … Lalu … Akhirnya …"
+      ],
+      "vocabulary": [
+        {
+          "id": "bermain",
+          "zh": "玩",
+          "syllables": "ber-ma-in",
+          "source": "textbook"
+        },
+        {
+          "id": "hati-hati",
+          "zh": "小心",
+          "syllables": "ha-ti-ha-ti",
+          "source": "textbook"
+        },
+        {
+          "id": "aman",
+          "zh": "安全的",
+          "syllables": "a-man",
+          "source": "textbook"
+        },
+        {
+          "id": "hujan",
+          "zh": "雨",
+          "syllables": "hu-jan",
+          "source": "textbook"
+        },
+        {
+          "id": "hidung",
+          "zh": "鼻子",
+          "syllables": "hi-dung",
+          "source": "textbook"
+        },
+        {
+          "id": "hadiah",
+          "zh": "禮物",
+          "syllables": "ha-di-ah",
+          "source": "textbook"
+        },
+        {
+          "id": "hotel",
+          "zh": "飯店",
+          "syllables": "ho-tel",
+          "source": "textbook"
+        },
+        {
+          "id": "helikopter",
+          "zh": "直升機",
+          "syllables": "he-li-kop-ter",
+          "source": "textbook"
+        },
+        {
+          "id": "hijau",
+          "zh": "綠色",
+          "syllables": "hi-jau",
+          "source": "textbook"
+        },
+        {
+          "id": "cabai",
+          "zh": "辣椒",
+          "syllables": "ca-bai",
+          "source": "textbook"
+        },
+        {
+          "id": "cecak",
+          "zh": "壁虎",
+          "syllables": "ce-cak",
+          "source": "textbook"
+        },
+        {
+          "id": "sepeda",
+          "zh": "腳踏車",
+          "syllables": "se-pe-da",
+          "source": "textbook"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "Hati-hati! Jangan berlari di tempat ramai.",
+          "zh": "小心！不要在人多的地方跑。",
+          "syllables": "ha-ti-ha-ti ja-ngan ber-la-ri di tem-pat ra-mai",
+          "source": "textbook"
+        },
+        {
+          "id": "Sabar! Jangan berebut.",
+          "zh": "耐心點！不要搶。",
+          "syllables": "sa-bar ja-ngan be-re-but",
+          "source": "textbook"
+        },
+        {
+          "id": "Apakah kamu terluka?",
+          "zh": "你受傷了嗎？",
+          "syllables": "a-pa-kah ka-mu ter-lu-ka",
+          "source": "textbook"
+        },
+        {
+          "id": "Apakah kalian mau bermain denganku?",
+          "zh": "你們想和我一起玩嗎？",
+          "syllables": "a-pa-kah ka-li-an mau ber-ma-in de-ngan-ku",
+          "source": "textbook"
+        },
+        {
+          "id": "Caca bisa naik sepeda roda dua.",
+          "zh": "Caca 會騎兩輪腳踏車。",
+          "syllables": "ca-ca bi-sa na-ik se-pe-da ro-da du-a",
+          "source": "textbook"
+        }
+      ]
+    },
+    {
+      "id": "sd1-bab3",
+      "grade": 1,
+      "bab": 3,
+      "title": "Awas Kuman!",
+      "titleZh": "小心病菌！",
+      "pages": "55-82",
+      "tujuanPembelajaran": "Kalian dapat mengamati gambar dengan baik. Kalian dapat membaca dan menulis suku kata ‘ka-’, ‘ki-’, ‘ku-’, ‘ke-’, dan ‘ko-’.",
+      "theme": "衛生與健康：Dilo 感冒打噴嚏、洗手時機、唱〈Balonku〉、分辨乾淨與髒的食物。",
+      "languageFocus": [
+        "suku kata ka-, ki-, ku-, ke-, ko-",
+        "書寫以 k 開頭的動物名稱",
+        "口語感嘆：Hatsyi!（哈啾）",
+        "健康習慣用語"
+      ],
+      "vocabulary": [
+        {
+          "id": "kuman",
+          "zh": "病菌",
+          "syllables": "ku-man",
+          "source": "textbook"
+        },
+        {
+          "id": "pilek",
+          "zh": "感冒（流鼻水）",
+          "syllables": "pi-lek",
+          "source": "textbook"
+        },
+        {
+          "id": "bersin",
+          "zh": "打噴嚏",
+          "syllables": "ber-sin",
+          "source": "textbook"
+        },
+        {
+          "id": "cuci tangan",
+          "zh": "洗手",
+          "syllables": "cu-ci ta-ngan",
+          "source": "textbook"
+        },
+        {
+          "id": "bersih",
+          "zh": "乾淨的",
+          "syllables": "ber-sih",
+          "source": "textbook"
+        },
+        {
+          "id": "kotor",
+          "zh": "髒的",
+          "syllables": "ko-tor",
+          "source": "textbook"
+        },
+        {
+          "id": "katak",
+          "zh": "青蛙",
+          "syllables": "ka-tak",
+          "source": "textbook"
+        },
+        {
+          "id": "kelinci",
+          "zh": "兔子",
+          "syllables": "ke-lin-ci",
+          "source": "textbook"
+        },
+        {
+          "id": "kuda",
+          "zh": "馬",
+          "syllables": "ku-da",
+          "source": "textbook"
+        },
+        {
+          "id": "kelapa",
+          "zh": "椰子",
+          "syllables": "ke-la-pa",
+          "source": "textbook"
+        },
+        {
+          "id": "kaca",
+          "zh": "玻璃",
+          "syllables": "ka-ca",
+          "source": "textbook"
+        },
+        {
+          "id": "kotak",
+          "zh": "箱子",
+          "syllables": "ko-tak",
+          "source": "textbook"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "Dilo sakit pilek.",
+          "zh": "Dilo 感冒了。",
+          "syllables": "di-lo sa-kit pi-lek",
+          "source": "textbook"
+        },
+        {
+          "id": "Mereka tak lupa pula untuk cuci tangan.",
+          "zh": "他們也沒忘記洗手。",
+          "syllables": "me-re-ka tak lu-pa pu-la un-tuk cu-ci ta-ngan",
+          "source": "textbook"
+        },
+        {
+          "id": "Jangan lupa cuci tanganmu.",
+          "zh": "別忘了洗手。",
+          "syllables": "ja-ngan lu-pa cu-ci ta-ngan-mu",
+          "source": "textbook"
+        },
+        {
+          "id": "Mari kita menjaga kebersihan.",
+          "zh": "讓我們保持清潔吧。",
+          "syllables": "ma-ri ki-ta men-ja-ga ke-ber-si-han",
+          "source": "textbook"
+        },
+        {
+          "id": "Ingat! Tutup mulut saat bersin dan batuk.",
+          "zh": "記住！打噴嚏和咳嗽時要摀住嘴。",
+          "syllables": "i-ngat tu-tup mu-lut sa-at ber-sin dan ba-tuk",
+          "source": "textbook"
+        }
+      ]
+    },
+    {
+      "id": "sd1-bab4",
+      "grade": 1,
+      "bab": 4,
+      "title": "Aku Bisa!",
+      "titleZh": "我做得到！",
+      "pages": "83-108",
+      "tujuanPembelajaran": "Kalian dapat menirukan gerakan dalam cerita. Kalian juga dapat membaca dan menulis suku kata ‘la-’, ‘li-’, ‘lu-’, ‘le-’, dan ‘lo-’.",
+      "theme": "動作與遊戲：動物跳舞的故事、傳統遊戲「ular naga」、推與拉。",
+      "languageFocus": [
+        "suku kata la-, li-, lu-, le-, lo-",
+        "動詞：動作詞彙",
+        "遊戲規則的步驟說明（a–h）",
+        "依序寫：Pertama-tama … Lalu … Akhirnya …"
+      ],
+      "vocabulary": [
+        {
+          "id": "lompat",
+          "zh": "跳",
+          "syllables": "lom-pat",
+          "source": "textbook"
+        },
+        {
+          "id": "lari",
+          "zh": "跑",
+          "syllables": "la-ri",
+          "source": "textbook"
+        },
+        {
+          "id": "menari",
+          "zh": "跳舞",
+          "syllables": "me-na-ri",
+          "source": "textbook"
+        },
+        {
+          "id": "merayap",
+          "zh": "爬行",
+          "syllables": "me-ra-yap",
+          "source": "textbook"
+        },
+        {
+          "id": "berenang",
+          "zh": "游泳",
+          "syllables": "be-re-nang",
+          "source": "textbook"
+        },
+        {
+          "id": "terbang",
+          "zh": "飛",
+          "syllables": "ter-bang",
+          "source": "textbook"
+        },
+        {
+          "id": "lalat",
+          "zh": "蒼蠅",
+          "syllables": "la-lat",
+          "source": "textbook"
+        },
+        {
+          "id": "lebah",
+          "zh": "蜜蜂",
+          "syllables": "le-bah",
+          "source": "textbook"
+        },
+        {
+          "id": "laba-laba",
+          "zh": "蜘蛛",
+          "syllables": "la-ba-la-ba",
+          "source": "textbook"
+        },
+        {
+          "id": "lutung",
+          "zh": "黑葉猴",
+          "syllables": "lu-tung",
+          "source": "textbook"
+        },
+        {
+          "id": "mendorong",
+          "zh": "推",
+          "syllables": "men-do-rong",
+          "source": "textbook"
+        },
+        {
+          "id": "menarik",
+          "zh": "拉",
+          "syllables": "me-na-rik",
+          "source": "textbook"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "Hop! Hop! Ayo, melompat, berlari, dan menari!",
+          "zh": "跳！跳！來跳、來跑、來跳舞吧！",
+          "syllables": "hop hop a-yo me-lom-pat ber-la-ri dan me-na-ri",
+          "source": "textbook"
+        },
+        {
+          "id": "Lalat terbang.",
+          "zh": "蒼蠅在飛。",
+          "syllables": "la-lat ter-bang",
+          "source": "textbook"
+        },
+        {
+          "id": "Lutung melompat.",
+          "zh": "黑葉猴在跳。",
+          "syllables": "lu-tung me-lom-pat",
+          "source": "textbook"
+        },
+        {
+          "id": "Kuda laut berenang.",
+          "zh": "海馬在游泳。",
+          "syllables": "ku-da la-ut be-re-nang",
+          "source": "textbook"
+        },
+        {
+          "id": "Laba-laba merayap.",
+          "zh": "蜘蛛在爬。",
+          "syllables": "la-ba-la-ba me-ra-yap",
+          "source": "textbook"
+        }
+      ]
+    },
+    {
+      "id": "sd1-bab5",
+      "grade": 1,
+      "bab": 5,
+      "title": "Teman Baru",
+      "titleZh": "新朋友",
+      "pages": "109-136",
+      "tujuanPembelajaran": "Kalian dapat mengenali kata-kata yang sopan. Kalian dapat mengenali tanda titik (.). Kalian juga dapat membaca dan menulis suku kata ‘ma-‘, ‘mi-‘, ‘mu-‘, ‘me-‘, ‘mo-‘.",
+      "theme": "交新朋友：害羞的 Mimi 認識 Maya 與 Moko；學習禮貌用語「四個魔法詞」。",
+      "languageFocus": [
+        "suku kata ma-, mi-, mu-, me-, mo-",
+        "tanda titik (.) 結束一個句子",
+        "kata ajaib（魔法詞）：tolong, terima kasih, maaf, permisi",
+        "禮貌說話"
+      ],
+      "vocabulary": [
+        {
+          "id": "teman",
+          "zh": "朋友",
+          "syllables": "te-man",
+          "source": "textbook"
+        },
+        {
+          "id": "baru",
+          "zh": "新的",
+          "syllables": "ba-ru",
+          "source": "textbook"
+        },
+        {
+          "id": "malu",
+          "zh": "害羞的",
+          "syllables": "ma-lu",
+          "source": "textbook"
+        },
+        {
+          "id": "tolong",
+          "zh": "請（幫忙）",
+          "syllables": "to-long",
+          "source": "textbook"
+        },
+        {
+          "id": "terima kasih",
+          "zh": "謝謝",
+          "syllables": "te-ri-ma ka-sih",
+          "source": "textbook"
+        },
+        {
+          "id": "maaf",
+          "zh": "對不起",
+          "syllables": "ma-af",
+          "source": "textbook"
+        },
+        {
+          "id": "permisi",
+          "zh": "借過／請問",
+          "syllables": "per-mi-si",
+          "source": "textbook"
+        },
+        {
+          "id": "madu",
+          "zh": "蜂蜜",
+          "syllables": "ma-du",
+          "source": "textbook"
+        },
+        {
+          "id": "mobil",
+          "zh": "汽車",
+          "syllables": "mo-bil",
+          "source": "textbook"
+        },
+        {
+          "id": "makan",
+          "zh": "吃",
+          "syllables": "ma-kan",
+          "source": "textbook"
+        },
+        {
+          "id": "minum",
+          "zh": "喝",
+          "syllables": "mi-num",
+          "source": "textbook"
+        },
+        {
+          "id": "merah",
+          "zh": "紅色",
+          "syllables": "me-rah",
+          "source": "textbook"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "Mimi ingin menyapa Maya. Namun, Mimi malu.",
+          "zh": "Mimi 想跟 Maya 打招呼，可是 Mimi 很害羞。",
+          "syllables": "mi-mi i-ngin me-nya-pa ma-ya na-mun mi-mi ma-lu",
+          "source": "textbook"
+        },
+        {
+          "id": "Mimi suka main bola.",
+          "zh": "Mimi 喜歡玩球。",
+          "syllables": "mi-mi su-ka ma-in bo-la",
+          "source": "textbook"
+        },
+        {
+          "id": "“Tolong ambilkan kue itu, Kakak!” kata Mimi.",
+          "zh": "「哥哥／姊姊，請幫我拿那塊蛋糕！」Mimi 說。",
+          "syllables": "to-long am-bil-kan ku-e i-tu ka-kak ka-ta mi-mi",
+          "source": "textbook"
+        },
+        {
+          "id": "“Maaf, Moko,” kata Mimi.",
+          "zh": "「對不起，Moko。」Mimi 說。",
+          "syllables": "ma-af mo-ko ka-ta mi-mi",
+          "source": "textbook"
+        },
+        {
+          "id": "“Terima kasih, Maya,” kata Mimi.",
+          "zh": "「謝謝你，Maya。」Mimi 說。",
+          "syllables": "te-ri-ma ka-sih ma-ya ka-ta mi-mi",
+          "source": "textbook"
+        }
+      ]
+    },
+    {
+      "id": "sd1-bab6",
+      "grade": 1,
+      "bab": 6,
+      "title": "Temanku Berbeda",
+      "titleZh": "我的朋友不一樣",
+      "pages": "139-164",
+      "tujuanPembelajaran": "Kalian dapat membaca dan menulis kata yang diawali dengan suku kata ‘ga-‘, ‘gi-‘, ‘gu-‘, ‘ge-‘, ‘go-‘. Kalian dapat menghitung benda dalam gambar.",
+      "theme": "差異與包容：大象 Gaga 與兔子 Kiki 雖然不同，仍能一起玩；觀察同學的不同特徵並數數。",
+      "languageFocus": [
+        "suku kata ga-, gi-, gu-, ge-, go-",
+        "數字與數數（lambang bilangan）",
+        "描述差異：berbeda-beda",
+        "配對卡牌遊戲"
+      ],
+      "vocabulary": [
+        {
+          "id": "berbeda",
+          "zh": "不同的",
+          "syllables": "ber-be-da",
+          "source": "textbook"
+        },
+        {
+          "id": "gajah",
+          "zh": "大象",
+          "syllables": "ga-jah",
+          "source": "textbook"
+        },
+        {
+          "id": "gembira",
+          "zh": "開心的",
+          "syllables": "gem-bi-ra",
+          "source": "textbook"
+        },
+        {
+          "id": "gigi",
+          "zh": "牙齒",
+          "syllables": "gi-gi",
+          "source": "textbook"
+        },
+        {
+          "id": "guru",
+          "zh": "老師",
+          "syllables": "gu-ru",
+          "source": "textbook"
+        },
+        {
+          "id": "garpu",
+          "zh": "叉子",
+          "syllables": "gar-pu",
+          "source": "textbook"
+        },
+        {
+          "id": "gula",
+          "zh": "糖",
+          "syllables": "gu-la",
+          "source": "textbook"
+        },
+        {
+          "id": "garam",
+          "zh": "鹽",
+          "syllables": "ga-ram",
+          "source": "textbook"
+        },
+        {
+          "id": "gagak",
+          "zh": "烏鴉",
+          "syllables": "ga-gak",
+          "source": "textbook"
+        },
+        {
+          "id": "gorila",
+          "zh": "大猩猩",
+          "syllables": "go-ri-la",
+          "source": "textbook"
+        },
+        {
+          "id": "gurita",
+          "zh": "章魚",
+          "syllables": "gu-ri-ta",
+          "source": "textbook"
+        },
+        {
+          "id": "kantin",
+          "zh": "餐廳／福利社",
+          "syllables": "kan-tin",
+          "source": "textbook"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "Kita berbeda-beda.",
+          "zh": "我們各不相同。",
+          "syllables": "ki-ta ber-be-da-be-da",
+          "source": "textbook"
+        },
+        {
+          "id": "Ini Gaga. Ini Kiki.",
+          "zh": "這是 Gaga。這是 Kiki。",
+          "syllables": "i-ni ga-ga i-ni ki-ki",
+          "source": "textbook"
+        },
+        {
+          "id": "Gaga mengajak Kiki bermain bersama.",
+          "zh": "Gaga 邀 Kiki 一起玩。",
+          "syllables": "ga-ga me-nga-jak ki-ki ber-ma-in ber-sa-ma",
+          "source": "textbook"
+        },
+        {
+          "id": "Gaga dan Kiki tetap bisa bermain bersama.",
+          "zh": "Gaga 和 Kiki 還是能一起玩。",
+          "syllables": "ga-ga dan ki-ki te-tap bi-sa ber-ma-in ber-sa-ma",
+          "source": "textbook"
+        },
+        {
+          "id": "Gaga gajah gembira.",
+          "zh": "Gaga 是隻開心的大象。",
+          "syllables": "ga-ga ga-jah gem-bi-ra",
+          "source": "textbook"
+        }
+      ]
+    },
+    {
+      "id": "sd1-bab7",
+      "grade": 1,
+      "bab": 7,
+      "title": "Aku Ingin",
+      "titleZh": "我想要",
+      "pages": "165-194",
+      "tujuanPembelajaran": "Kalian dapat mengenali bentuk uang melalui bacaan. Kalian juga dapat membaca dan menulis kata-kata sederhana.",
+      "theme": "想要與需要：Bimo 想要玩具卡車，但更需要新鞋；認識硬幣與紙鈔、存錢。",
+      "languageFocus": [
+        "複習字母發音並拼合成詞（menggabungkan bunyi huruf）",
+        "讀寫簡單詞",
+        "kebutuhan（需要）vs keinginan（想要）",
+        "uang logam（硬幣）與 uang kertas（紙鈔）"
+      ],
+      "vocabulary": [
+        {
+          "id": "ingin",
+          "zh": "想要",
+          "syllables": "i-ngin",
+          "source": "textbook"
+        },
+        {
+          "id": "butuh",
+          "zh": "需要",
+          "syllables": "bu-tuh",
+          "source": "textbook"
+        },
+        {
+          "id": "uang",
+          "zh": "錢",
+          "syllables": "u-ang",
+          "source": "textbook"
+        },
+        {
+          "id": "uang logam",
+          "zh": "硬幣",
+          "syllables": "u-ang lo-gam",
+          "source": "textbook"
+        },
+        {
+          "id": "uang kertas",
+          "zh": "紙鈔",
+          "syllables": "u-ang ker-tas",
+          "source": "textbook"
+        },
+        {
+          "id": "menabung",
+          "zh": "存錢",
+          "syllables": "me-na-bung",
+          "source": "textbook"
+        },
+        {
+          "id": "celengan",
+          "zh": "存錢筒",
+          "syllables": "ce-leng-an",
+          "source": "textbook"
+        },
+        {
+          "id": "pasar",
+          "zh": "市場",
+          "syllables": "pa-sar",
+          "source": "textbook"
+        },
+        {
+          "id": "susu",
+          "zh": "牛奶",
+          "syllables": "su-su",
+          "source": "textbook"
+        },
+        {
+          "id": "roti",
+          "zh": "麵包",
+          "syllables": "ro-ti",
+          "source": "textbook"
+        },
+        {
+          "id": "tahu",
+          "zh": "豆腐",
+          "syllables": "ta-hu",
+          "source": "textbook"
+        },
+        {
+          "id": "sepatu",
+          "zh": "鞋子",
+          "syllables": "se-pa-tu",
+          "source": "textbook"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "Ayah berjualan tahu di pasar.",
+          "zh": "爸爸在市場賣豆腐。",
+          "syllables": "a-yah ber-ju-a-lan ta-hu di pa-sar",
+          "source": "textbook"
+        },
+        {
+          "id": "Bimo ingin truk mainan itu.",
+          "zh": "Bimo 想要那台玩具卡車。",
+          "syllables": "bi-mo i-ngin truk ma-i-nan i-tu",
+          "source": "textbook"
+        },
+        {
+          "id": "Ayah sedang menabung untuk membeli sepatu Bimo.",
+          "zh": "爸爸正在存錢買 Bimo 的鞋子。",
+          "syllables": "a-yah se-dang me-na-bung un-tuk mem-be-li se-pa-tu bi-mo",
+          "source": "textbook"
+        },
+        {
+          "id": "Bimo ingin truk mainan. Akan tetapi, Bimo butuh sepatu.",
+          "zh": "Bimo 想要玩具卡車，但是 Bimo 需要鞋子。",
+          "syllables": "bi-mo i-ngin truk ma-i-nan a-kan te-ta-pi bi-mo bu-tuh se-pa-tu",
+          "source": "textbook"
+        },
+        {
+          "id": "Ayah berkata bahwa uang logam dan uang kertas itu sama saja.",
+          "zh": "爸爸說硬幣和紙鈔是一樣的。",
+          "syllables": "a-yah ber-ka-ta bah-wa u-ang lo-gam dan u-ang ker-tas i-tu sa-ma sa-ja",
+          "source": "textbook"
+        }
+      ]
+    },
+    {
+      "id": "sd1-bab8",
+      "grade": 1,
+      "bab": 8,
+      "title": "Di Sekitar Rumah",
+      "titleZh": "家的周圍",
+      "pages": "195-221",
+      "tujuanPembelajaran": "Kalian dapat mengenali arah. Kalian dapat membaca dan menulis kata-kata sederhana tentang letak, arah, dan pekerja di sekitar kalian.",
+      "theme": "家附近的環境：看地圖、方位與位置詞、穿制服的保全人員、陌生人來接時的安全。",
+      "languageFocus": [
+        "位置／方位詞：atas, bawah, dalam, luar, kanan, kiri",
+        "介詞 di + 位置詞",
+        "地圖符號（keterangan peta）",
+        "職業名稱：polisi, satpam"
+      ],
+      "vocabulary": [
+        {
+          "id": "rumah",
+          "zh": "家",
+          "syllables": "ru-mah",
+          "source": "textbook"
+        },
+        {
+          "id": "atas",
+          "zh": "上面",
+          "syllables": "a-tas",
+          "source": "textbook"
+        },
+        {
+          "id": "bawah",
+          "zh": "下面",
+          "syllables": "ba-wah",
+          "source": "textbook"
+        },
+        {
+          "id": "dalam",
+          "zh": "裡面",
+          "syllables": "da-lam",
+          "source": "textbook"
+        },
+        {
+          "id": "luar",
+          "zh": "外面",
+          "syllables": "lu-ar",
+          "source": "textbook"
+        },
+        {
+          "id": "kanan",
+          "zh": "右邊",
+          "syllables": "ka-nan",
+          "source": "textbook"
+        },
+        {
+          "id": "kiri",
+          "zh": "左邊",
+          "syllables": "ki-ri",
+          "source": "textbook"
+        },
+        {
+          "id": "polisi",
+          "zh": "警察",
+          "syllables": "po-li-si",
+          "source": "textbook"
+        },
+        {
+          "id": "satpam",
+          "zh": "保全人員",
+          "syllables": "sat-pam",
+          "source": "textbook"
+        },
+        {
+          "id": "jembatan",
+          "zh": "橋",
+          "syllables": "jem-ba-tan",
+          "source": "textbook"
+        },
+        {
+          "id": "sungai",
+          "zh": "河",
+          "syllables": "su-ngai",
+          "source": "textbook"
+        },
+        {
+          "id": "peta",
+          "zh": "地圖",
+          "syllables": "pe-ta",
+          "source": "textbook"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "Ada bantal di atas tempat tidur.",
+          "zh": "床上有枕頭。",
+          "syllables": "a-da ban-tal di a-tas tem-pat ti-dur",
+          "source": "textbook"
+        },
+        {
+          "id": "Ada truk mainan di bawah tempat tidur.",
+          "zh": "床底下有玩具卡車。",
+          "syllables": "a-da truk ma-i-nan di ba-wah tem-pat ti-dur",
+          "source": "textbook"
+        },
+        {
+          "id": "Ada baju di dalam lemari.",
+          "zh": "衣櫃裡有衣服。",
+          "syllables": "a-da ba-ju di da-lam le-ma-ri",
+          "source": "textbook"
+        },
+        {
+          "id": "Ada buku di luar kotak.",
+          "zh": "箱子外面有書。",
+          "syllables": "a-da bu-ku di lu-ar ko-tak",
+          "source": "textbook"
+        },
+        {
+          "id": "Berhati-hatilah di luar rumah.",
+          "zh": "在家外面要小心。",
+          "syllables": "ber-ha-ti-ha-ti-lah di lu-ar ru-mah",
+          "source": "textbook"
+        }
+      ]
+    }
+  ]
+}

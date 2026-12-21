@@ -1,0 +1,15 @@
+{
+  "id": "sibi-bahasa-indonesia-sd1-3",
+  "title": "SIBI 印尼文小學冒險",
+  "knowledgeGoal": "Kurikulum Merdeka Bahasa Indonesia SD Kelas 1–3 (SIBI 官方教材)",
+  "genre": "language-learning",
+  "entry": "game/index.html",
+  "locales": ["zh-Hant"],
+  "defaultLocale": "zh-Hant",
+  "viewport": "mobile-first",
+  "dataDriven": true,
+  "dataPaths": {
+    "manifest": "data/manifest.json",
+    "grades": "data/grades/"
+  }
+}

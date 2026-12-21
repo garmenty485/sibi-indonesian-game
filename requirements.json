@@ -1,0 +1,35 @@
+{
+  "userWords": "依印尼官方 SIBI 教材 SD1–3 製作瀏覽器遊戲；關卡為第 n 年級第幾課；要能練發音；保留四～六年級擴充；Game-Anything 資料驅動架構。",
+  "requirements": [
+    {
+      "id": "R1",
+      "text": "關卡分為第 n 年級第幾課，標題與官方 Bab 一致",
+      "check": "state"
+    },
+    {
+      "id": "R2",
+      "text": "發音練習含 TTS 與語音辨識／錄音回放替代",
+      "check": "play"
+    },
+    {
+      "id": "R3",
+      "text": "SD1–3 可玩，SD4–6 為 Coming Soon 預留槽位",
+      "check": "visual"
+    },
+    {
+      "id": "R4",
+      "text": "課程資料與引擎程式分離，僅 JSON 擴充",
+      "check": "state"
+    },
+    {
+      "id": "R5",
+      "text": "進度 stars/XP/錯題本存 localStorage",
+      "check": "state"
+    },
+    {
+      "id": "R6",
+      "text": "iOS Safari 行動優先 PWA 與安全區域",
+      "check": "visual"
+    }
+  ]
+}

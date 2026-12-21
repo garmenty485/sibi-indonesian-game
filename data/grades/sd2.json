@@ -1,0 +1,991 @@
+{
+  "schemaVersion": 1,
+  "grade": 2,
+  "levelLabel": "Kelas 2",
+  "book": {
+    "title": "Bahasa Indonesia: Keluargaku Unik",
+    "edition": "Edisi Revisi, 2024",
+    "author": "Eni Priyanti, Widjati Hartiningtyas",
+    "isbn": "978-623-388-133-3 (jil.2 PDF)",
+    "source": "https://static-sc.cloudapp.web.id/content/pdf/bukuteks/kurikulum21/Indonesia_BS_KLS_II_Rev.pdf (SIBI mirror copy of the official book)",
+    "sibi": "https://buku.kemendikdasmen.go.id/katalog/bahasa-indonesia-keluargaku-unik-untuk-sd-mi-kelas-ii-edisi-revisi"
+  },
+  "babs": [
+    {
+      "id": "sd2-bab1",
+      "grade": 2,
+      "bab": 1,
+      "title": "Mengenal Perasaan",
+      "titleZh": "認識情緒",
+      "pages": "1-18",
+      "tujuanPembelajaran": "Setelah mempelajari bab ini, kamu akan mengenal jenis-jenis perasaan dan menceritakannya. Kamu juga akan dapat menulis kalimat menggunakan huruf kapital dan tanda baca yang tepat.",
+      "theme": "情緒：詩〈Sampai Jumpa〉、故事〈Mimi Marah〉、各種讓自己平靜的方法。",
+      "languageFocus": [
+        "jenis-jenis perasaan（各種情緒）",
+        "huruf kapital：句首與人名",
+        "tanda baca：titik, koma, tanya, seru",
+        "句型：Saya merasa … karena …"
+      ],
+      "vocabulary": [
+        {
+          "id": "perasaan",
+          "zh": "情緒、感受",
+          "syllables": "pe-ra-sa-an",
+          "source": "textbook"
+        },
+        {
+          "id": "marah",
+          "zh": "生氣",
+          "syllables": "ma-rah",
+          "source": "textbook"
+        },
+        {
+          "id": "sedih",
+          "zh": "傷心",
+          "syllables": "se-dih",
+          "source": "textbook"
+        },
+        {
+          "id": "malu",
+          "zh": "害羞、羞愧",
+          "syllables": "ma-lu",
+          "source": "textbook"
+        },
+        {
+          "id": "senang",
+          "zh": "高興",
+          "syllables": "se-nang",
+          "source": "textbook"
+        },
+        {
+          "id": "kesal",
+          "zh": "惱怒",
+          "syllables": "ke-sal",
+          "source": "textbook"
+        },
+        {
+          "id": "takut",
+          "zh": "害怕",
+          "syllables": "ta-kut",
+          "source": "textbook"
+        },
+        {
+          "id": "bahagia",
+          "zh": "幸福",
+          "syllables": "ba-ha-gi-a",
+          "source": "textbook"
+        },
+        {
+          "id": "huruf kapital",
+          "zh": "大寫字母",
+          "syllables": "hu-ruf ka-pi-tal",
+          "source": "textbook"
+        },
+        {
+          "id": "tanda baca",
+          "zh": "標點符號",
+          "syllables": "tan-da ba-ca",
+          "source": "textbook"
+        },
+        {
+          "id": "boneka",
+          "zh": "娃娃",
+          "syllables": "bo-ne-ka",
+          "source": "textbook"
+        },
+        {
+          "id": "tenang",
+          "zh": "平靜的",
+          "syllables": "te-nang",
+          "source": "theme-fit"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "Mimi kesal dan marah sekali.",
+          "zh": "Mimi 很惱怒，非常生氣。",
+          "syllables": "mi-mi ke-sal dan ma-rah se-ka-li",
+          "source": "textbook"
+        },
+        {
+          "id": "Mimi jadi malu karena tidak mau mengalah.",
+          "zh": "Mimi 因為不肯讓步而感到羞愧。",
+          "syllables": "mi-mi ja-di ma-lu ka-re-na ti-dak mau me-nga-lah",
+          "source": "textbook"
+        },
+        {
+          "id": "Bermain bersama membuat hati senang dan bahagia.",
+          "zh": "一起玩讓心情愉快又幸福。",
+          "syllables": "ber-ma-in ber-sa-ma mem-bu-at ha-ti se-nang dan ba-ha-gi-a",
+          "source": "textbook"
+        },
+        {
+          "id": "Saya merasa marah karena boneka saya rusak.",
+          "zh": "我很生氣，因為我的娃娃壞了。",
+          "syllables": "sa-ya me-ra-sa ma-rah ka-re-na bo-ne-ka sa-ya ru-sak",
+          "source": "textbook"
+        },
+        {
+          "id": "Sedih hati kurasa.",
+          "zh": "我感到傷心。（詩句）",
+          "syllables": "se-dih ha-ti ku-ra-sa",
+          "source": "textbook"
+        }
+      ]
+    },
+    {
+      "id": "sd2-bab2",
+      "grade": 2,
+      "bab": 2,
+      "title": "Menjaga Kesehatan",
+      "titleZh": "保持健康",
+      "pages": "19-38",
+      "tujuanPembelajaran": "Setelah mempelajari bab ini, kamu akan mengetahui kesehatan mata dan olahraga. Kamu juga akan dapat menulis kalimat dengan pola subjek, predikat, dan objek. Selain itu, kamu akan membaca kalimat berisi kata-kata yang sering kamu temui sehari-hari. Kamu juga akan dapat membaca grafik.",
+      "theme": "眼睛保健（20-20-20 規則）、故事〈Kacamata Kadek〉、運動種類與長條圖。",
+      "languageFocus": [
+        "kalimat S-P-O（主詞・謂語・受詞）",
+        "Kosakata Baru：gawai, klinik",
+        "membaca grafik（讀長條圖）",
+        "日常高頻詞"
+      ],
+      "vocabulary": [
+        {
+          "id": "kesehatan",
+          "zh": "健康",
+          "syllables": "ke-se-ha-tan",
+          "source": "textbook"
+        },
+        {
+          "id": "mata",
+          "zh": "眼睛",
+          "syllables": "ma-ta",
+          "source": "textbook"
+        },
+        {
+          "id": "kacamata",
+          "zh": "眼鏡",
+          "syllables": "ka-ca-ma-ta",
+          "source": "textbook"
+        },
+        {
+          "id": "olahraga",
+          "zh": "運動",
+          "syllables": "o-lah-ra-ga",
+          "source": "textbook"
+        },
+        {
+          "id": "gawai",
+          "zh": "電子裝置",
+          "syllables": "ga-wai",
+          "source": "textbook"
+        },
+        {
+          "id": "klinik",
+          "zh": "診所",
+          "syllables": "kli-nik",
+          "source": "textbook"
+        },
+        {
+          "id": "dokter",
+          "zh": "醫生",
+          "syllables": "dok-ter",
+          "source": "textbook"
+        },
+        {
+          "id": "grafik",
+          "zh": "圖表",
+          "syllables": "gra-fik",
+          "source": "textbook"
+        },
+        {
+          "id": "subjek",
+          "zh": "主詞",
+          "syllables": "sub-jek",
+          "source": "textbook"
+        },
+        {
+          "id": "predikat",
+          "zh": "謂語",
+          "syllables": "pre-di-kat",
+          "source": "textbook"
+        },
+        {
+          "id": "objek",
+          "zh": "受詞",
+          "syllables": "ob-jek",
+          "source": "textbook"
+        },
+        {
+          "id": "berenang",
+          "zh": "游泳",
+          "syllables": "be-re-nang",
+          "source": "textbook"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "Kadek suka membaca buku.",
+          "zh": "Kadek 喜歡讀書。",
+          "syllables": "ka-dek su-ka mem-ba-ca bu-ku",
+          "source": "textbook"
+        },
+        {
+          "id": "Ibu mengajak Kadek ke klinik mata.",
+          "zh": "媽媽帶 Kadek 去眼科診所。",
+          "syllables": "i-bu me-nga-jak ka-dek ke kli-nik ma-ta",
+          "source": "textbook"
+        },
+        {
+          "id": "Dokter memeriksa mata Kadek.",
+          "zh": "醫生檢查 Kadek 的眼睛。",
+          "syllables": "dok-ter me-me-rik-sa ma-ta ka-dek",
+          "source": "textbook"
+        },
+        {
+          "id": "Berhentilah melihat gawai setiap 20 menit.",
+          "zh": "每 20 分鐘就停止看螢幕。",
+          "syllables": "ber-hen-ti-lah me-li-hat ga-wai se-ti-ap 20 me-nit",
+          "source": "textbook"
+        },
+        {
+          "id": "Kadek membaca buku.",
+          "zh": "Kadek 讀書。（S-P-O 例句）",
+          "syllables": "ka-dek mem-ba-ca bu-ku",
+          "source": "textbook"
+        }
+      ]
+    },
+    {
+      "id": "sd2-bab3",
+      "grade": 2,
+      "bab": 3,
+      "title": "Berhati-hati di Mana Saja",
+      "titleZh": "隨時隨地小心",
+      "pages": "39-62",
+      "tujuanPembelajaran": "Setelah mempelajari bab ini, kamu akan mengetahui keselamatan di tempat umum, melakukan percakapan sederhana, dan menulis cerita tentang pengalaman pribadi. Kamu juga akan dapat menulis kalimat perintah dan mengenal di sebagai kata depan dan awalan.",
+      "theme": "公共場所安全：過馬路歌〈Menyeberang Jalan〉、4T 過馬路法、交通謎語、寫過馬路經驗。",
+      "languageFocus": [
+        "kalimat perintah（命令句，以 ! 結尾）",
+        "di 作介詞（分開寫：di sekolah）vs di- 作前綴（合寫：dimakan）",
+        "percakan sederhana（簡單對話）",
+        "pengalaman pribadi（個人經驗寫作）"
+      ],
+      "vocabulary": [
+        {
+          "id": "keselamatan",
+          "zh": "安全",
+          "syllables": "ke-se-la-ma-tan",
+          "source": "textbook"
+        },
+        {
+          "id": "penyeberangan",
+          "zh": "行人穿越道",
+          "syllables": "pe-nye-be-rang-an",
+          "source": "textbook"
+        },
+        {
+          "id": "pejalan kaki",
+          "zh": "行人",
+          "syllables": "pe-ja-lan ka-ki",
+          "source": "textbook"
+        },
+        {
+          "id": "melintasi",
+          "zh": "穿越",
+          "syllables": "me-lin-ta-si",
+          "source": "textbook"
+        },
+        {
+          "id": "sejenak",
+          "zh": "片刻",
+          "syllables": "se-je-nak",
+          "source": "textbook"
+        },
+        {
+          "id": "aman",
+          "zh": "安全的",
+          "syllables": "a-man",
+          "source": "textbook"
+        },
+        {
+          "id": "trotoar",
+          "zh": "人行道",
+          "syllables": "tro-to-ar",
+          "source": "textbook"
+        },
+        {
+          "id": "jalan raya",
+          "zh": "大馬路",
+          "syllables": "ja-lan ra-ya",
+          "source": "textbook"
+        },
+        {
+          "id": "lampu lalu lintas",
+          "zh": "交通號誌燈",
+          "syllables": "lam-pu la-lu lin-tas",
+          "source": "textbook"
+        },
+        {
+          "id": "menyeberang",
+          "zh": "過（馬路）",
+          "syllables": "me-nye-be-rang",
+          "source": "textbook"
+        },
+        {
+          "id": "berhenti",
+          "zh": "停下",
+          "syllables": "ber-hen-ti",
+          "source": "textbook"
+        },
+        {
+          "id": "hati-hati",
+          "zh": "小心",
+          "syllables": "ha-ti-ha-ti",
+          "source": "textbook"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "Tunggu di sini dulu, Davi!",
+          "zh": "Davi，先在這裡等！",
+          "syllables": "tung-gu di si-ni du-lu da-vi",
+          "source": "textbook"
+        },
+        {
+          "id": "Ingatlah cara menyeberang jalan yang aman!",
+          "zh": "記住安全過馬路的方法！",
+          "syllables": "i-ngat-lah ca-ra me-nye-be-rang ja-lan yang a-man",
+          "source": "textbook"
+        },
+        {
+          "id": "Jangan bermain di dekat jalan raya!",
+          "zh": "不要在大馬路附近玩！",
+          "syllables": "ja-ngan ber-ma-in di de-kat ja-lan ra-ya",
+          "source": "textbook"
+        },
+        {
+          "id": "Berjalanlah di trotoar!",
+          "zh": "走人行道！",
+          "syllables": "ber-ja-lan-lah di tro-to-ar",
+          "source": "textbook"
+        },
+        {
+          "id": "Jangan menyeberang jalan sembarangan!",
+          "zh": "不要任意穿越馬路！",
+          "syllables": "ja-ngan me-nye-be-rang ja-lan sem-ba-rang-an",
+          "source": "textbook"
+        }
+      ]
+    },
+    {
+      "id": "sd2-bab4",
+      "grade": 2,
+      "bab": 4,
+      "title": "Keluargaku Unik",
+      "titleZh": "我的獨特家庭",
+      "pages": "63-86",
+      "tujuanPembelajaran": "Setelah mempelajari bab ini, kamu akan mengenal tentang keragaman keluarga. Kamu juga akan dapat menyimak informasi melalui teks gambar yang dibacakan. Selain itu, kamu akan dapat menulis kalimat aktif dan kalimat pasif, serta memahami kalimat informatif dari tabel.",
+      "theme": "家庭多樣性：故事〈Noken Kebanggaan Kami〉（巴布亞傳統袋 noken）、家務分工表。",
+      "languageFocus": [
+        "kalimat aktif（me- 動詞）vs kalimat pasif（di- 動詞）",
+        "從表格讀出資訊句（kalimat informatif）",
+        "步驟寫作：langkah-langkah membuat noken",
+        "Kosakata Baru：noken, usang, mendiang"
+      ],
+      "vocabulary": [
+        {
+          "id": "keluarga",
+          "zh": "家庭",
+          "syllables": "ke-lu-ar-ga",
+          "source": "textbook"
+        },
+        {
+          "id": "keragaman",
+          "zh": "多樣性",
+          "syllables": "ke-ra-ga-man",
+          "source": "textbook"
+        },
+        {
+          "id": "noken",
+          "zh": "巴布亞傳統編織袋",
+          "syllables": "no-ken",
+          "source": "textbook"
+        },
+        {
+          "id": "usang",
+          "zh": "舊的、破舊的",
+          "syllables": "u-sang",
+          "source": "textbook"
+        },
+        {
+          "id": "mendiang",
+          "zh": "已故的",
+          "syllables": "men-di-ang",
+          "source": "textbook"
+        },
+        {
+          "id": "bangga",
+          "zh": "驕傲的",
+          "syllables": "bang-ga",
+          "source": "textbook"
+        },
+        {
+          "id": "merajut",
+          "zh": "編織",
+          "syllables": "me-ra-jut",
+          "source": "textbook"
+        },
+        {
+          "id": "mengurai",
+          "zh": "解開、梳理",
+          "syllables": "me-ngu-rai",
+          "source": "textbook"
+        },
+        {
+          "id": "kalimat aktif",
+          "zh": "主動句",
+          "syllables": "ka-li-mat ak-tif",
+          "source": "textbook"
+        },
+        {
+          "id": "kalimat pasif",
+          "zh": "被動句",
+          "syllables": "ka-li-mat pa-sif",
+          "source": "textbook"
+        },
+        {
+          "id": "tugas",
+          "zh": "任務、家務",
+          "syllables": "tu-gas",
+          "source": "textbook"
+        },
+        {
+          "id": "kakak",
+          "zh": "哥哥／姊姊",
+          "syllables": "ka-kak",
+          "source": "textbook"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "Alex selalu memakai noken berwarna kuning.",
+          "zh": "Alex 總是背著黃色的 noken。",
+          "syllables": "a-lex se-la-lu me-ma-kai no-ken ber-war-na ku-ning",
+          "source": "textbook"
+        },
+        {
+          "id": "Alex memakai noken baru.",
+          "zh": "Alex 背著新的 noken。（主動句）",
+          "syllables": "a-lex me-ma-kai no-ken ba-ru",
+          "source": "textbook"
+        },
+        {
+          "id": "Noken baru dipakai Alex.",
+          "zh": "新的 noken 被 Alex 背著。（被動句）",
+          "syllables": "no-ken ba-ru di-pa-kai a-lex",
+          "source": "textbook"
+        },
+        {
+          "id": "Mama akan membuatkan noken yang baru.",
+          "zh": "媽媽會做一個新的 noken。",
+          "syllables": "ma-ma a-kan mem-bu-at-kan no-ken yang ba-ru",
+          "source": "textbook"
+        },
+        {
+          "id": "Ayah mencuci piring di malam hari.",
+          "zh": "爸爸晚上洗碗。",
+          "syllables": "a-yah men-cu-ci pi-ring di ma-lam ha-ri",
+          "source": "textbook"
+        }
+      ]
+    },
+    {
+      "id": "sd2-bab5",
+      "grade": 2,
+      "bab": 5,
+      "title": "Berteman dalam Keragaman",
+      "titleZh": "在多元中交朋友",
+      "pages": "87-110",
+      "tujuanPembelajaran": "Setelah mempelajari bab ini, kamu akan dapat menggunakan kata ajaib, membaca fabel, memaknai kosakata, bermain peran, dan menulis fabel. Kamu juga akan mengenal kata benda, kata sifat, dan antonim, serta dapat menuliskannya dalam kalimat.",
+      "theme": "接納差異：五個魔法詞海報、寓言〈Rahasia Kaki Itik〉、角色扮演。",
+      "languageFocus": [
+        "5 kata ajaib：maaf, terima kasih, tolong, permisi, silakan",
+        "fabel（寓言）",
+        "kata benda + kata sifat（名詞＋形容詞）",
+        "antonim（反義詞，符號 ><）"
+      ],
+      "vocabulary": [
+        {
+          "id": "kata ajaib",
+          "zh": "魔法詞（禮貌用語）",
+          "syllables": "ka-ta a-ja-ib",
+          "source": "textbook"
+        },
+        {
+          "id": "silakan",
+          "zh": "請（隨意）",
+          "syllables": "si-la-kan",
+          "source": "textbook"
+        },
+        {
+          "id": "fabel",
+          "zh": "寓言",
+          "syllables": "fa-bel",
+          "source": "textbook"
+        },
+        {
+          "id": "rahasia",
+          "zh": "秘密",
+          "syllables": "ra-ha-si-a",
+          "source": "textbook"
+        },
+        {
+          "id": "kawanan",
+          "zh": "群",
+          "syllables": "ka-wa-nan",
+          "source": "textbook"
+        },
+        {
+          "id": "berselaput",
+          "zh": "有蹼的",
+          "syllables": "ber-se-la-put",
+          "source": "textbook"
+        },
+        {
+          "id": "istimewa",
+          "zh": "特別的",
+          "syllables": "is-ti-me-wa",
+          "source": "textbook"
+        },
+        {
+          "id": "minder",
+          "zh": "自卑的",
+          "syllables": "min-der",
+          "source": "textbook"
+        },
+        {
+          "id": "kata benda",
+          "zh": "名詞",
+          "syllables": "ka-ta ben-da",
+          "source": "textbook"
+        },
+        {
+          "id": "kata sifat",
+          "zh": "形容詞",
+          "syllables": "ka-ta si-fat",
+          "source": "textbook"
+        },
+        {
+          "id": "antonim",
+          "zh": "反義詞",
+          "syllables": "an-to-nim",
+          "source": "textbook"
+        },
+        {
+          "id": "itik",
+          "zh": "鴨子",
+          "syllables": "i-tik",
+          "source": "textbook"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "Kata ajaib dapat membuat orang bahagia.",
+          "zh": "魔法詞能讓人開心。",
+          "syllables": "ka-ta a-ja-ib da-pat mem-bu-at o-rang ba-ha-gi-a",
+          "source": "textbook"
+        },
+        {
+          "id": "Maaf, Bening! Aku tidak sengaja merobek sampul bukunya.",
+          "zh": "對不起，Bening！我不小心把書的封面撕破了。",
+          "syllables": "ma-af be-ning a-ku ti-dak se-nga-ja me-ro-bek sam-pul bu-ku-nya",
+          "source": "textbook"
+        },
+        {
+          "id": "Mereka mengejek kakinya yang pendek dan kasar.",
+          "zh": "牠們嘲笑牠又短又粗的腳。",
+          "syllables": "me-re-ka me-nge-jek ka-ki-nya yang pen-dek dan ka-sar",
+          "source": "textbook"
+        },
+        {
+          "id": "Ayam berterima kasih.",
+          "zh": "雞道謝了。",
+          "syllables": "a-yam ber-te-ri-ma ka-sih",
+          "source": "textbook"
+        },
+        {
+          "id": "Itik tidak merasa minder lagi.",
+          "zh": "鴨子不再自卑了。",
+          "syllables": "i-tik ti-dak me-ra-sa min-der la-gi",
+          "source": "textbook"
+        }
+      ]
+    },
+    {
+      "id": "sd2-bab6",
+      "grade": 2,
+      "bab": 6,
+      "title": "Bijak Memakai Uang",
+      "titleZh": "聰明用錢",
+      "pages": "111-134",
+      "tujuanPembelajaran": "Setelah mempelajari bab ini, kamu akan mengenal uang dan pekerjaan. Kamu juga akan mengenal peribahasa. Selain itu, kamu akan memahami pantun sederhana dan mengenali rima di dalamnya. Kamu juga akan dapat membedakan pengeluaran barang dan jasa.",
+      "theme": "金錢與工作：pantun〈Menabung〉、故事〈Labih dan Arai〉、需要 vs 想要、職業產生的商品與服務。",
+      "languageFocus": [
+        "pantun 與 rima akhir（尾韻 a-b-a-b）",
+        "peribahasa（諺語）",
+        "pekerjaan 產生 barang 或 jasa",
+        "pengeluaran（支出）：barang vs jasa"
+      ],
+      "vocabulary": [
+        {
+          "id": "uang",
+          "zh": "錢",
+          "syllables": "u-ang",
+          "source": "textbook"
+        },
+        {
+          "id": "menabung",
+          "zh": "存錢",
+          "syllables": "me-na-bung",
+          "source": "textbook"
+        },
+        {
+          "id": "berhemat",
+          "zh": "節省",
+          "syllables": "ber-he-mat",
+          "source": "textbook"
+        },
+        {
+          "id": "pekerjaan",
+          "zh": "工作、職業",
+          "syllables": "pe-ker-ja-an",
+          "source": "textbook"
+        },
+        {
+          "id": "jasa",
+          "zh": "服務",
+          "syllables": "ja-sa",
+          "source": "textbook"
+        },
+        {
+          "id": "barang",
+          "zh": "商品",
+          "syllables": "ba-rang",
+          "source": "textbook"
+        },
+        {
+          "id": "pantun",
+          "zh": "班頓詩",
+          "syllables": "pan-tun",
+          "source": "textbook"
+        },
+        {
+          "id": "rima",
+          "zh": "韻",
+          "syllables": "ri-ma",
+          "source": "textbook"
+        },
+        {
+          "id": "peribahasa",
+          "zh": "諺語",
+          "syllables": "pe-ri-ba-ha-sa",
+          "source": "textbook"
+        },
+        {
+          "id": "pengeluaran",
+          "zh": "支出",
+          "syllables": "pe-nge-lu-ar-an",
+          "source": "textbook"
+        },
+        {
+          "id": "jajan",
+          "zh": "買零食",
+          "syllables": "ja-jan",
+          "source": "textbook"
+        },
+        {
+          "id": "uang saku",
+          "zh": "零用錢",
+          "syllables": "u-ang sa-ku",
+          "source": "textbook"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "Labih dan Arai mendapat uang saku mingguan.",
+          "zh": "Labih 和 Arai 領到每週的零用錢。",
+          "syllables": "la-bih dan a-rai men-da-pat u-ang sa-ku ming-gu-an",
+          "source": "textbook"
+        },
+        {
+          "id": "Sisa uang sakunya ditabung untuk membeli sepeda baru.",
+          "zh": "剩下的零用錢存起來買新腳踏車。",
+          "syllables": "si-sa u-ang sa-ku-nya di-ta-bung un-tuk mem-be-li se-pe-da ba-ru",
+          "source": "textbook"
+        },
+        {
+          "id": "Sedikit demi sedikit, lama-lama menjadi bukit.",
+          "zh": "積少成多。（諺語）",
+          "syllables": "se-di-kit de-mi se-di-kit la-ma-la-ma men-ja-di bu-kit",
+          "source": "textbook"
+        },
+        {
+          "id": "Rajin pangkal pandai, hemat pangkal kaya.",
+          "zh": "勤奮是聰明之本，節儉是致富之本。（諺語）",
+          "syllables": "ra-jin pang-kal pan-dai he-mat pang-kal ka-ya",
+          "source": "textbook"
+        },
+        {
+          "id": "Lebih baik ditabung saja.",
+          "zh": "不如把它存起來。（pantun 句）",
+          "syllables": "le-bih ba-ik di-ta-bung sa-ja",
+          "source": "textbook"
+        }
+      ]
+    },
+    {
+      "id": "sd2-bab7",
+      "grade": 2,
+      "bab": 7,
+      "title": "Sayang Lingkungan",
+      "titleZh": "愛護環境",
+      "pages": "135-154",
+      "tujuanPembelajaran": "Setelah mempelajari bab ini, kamu akan dapat menceritakan langkah-langkah mendaur ulang sampah plastik, menulis kalimat imbauan dan kata ulang, serta membaca dan menulis puisi.",
+      "theme": "環境與回收：製作環保磚（bata ramah lingkungan）的步驟、詩〈Ketika Hujan Turun〉。",
+      "languageFocus": [
+        "teks prosedur／langkah-langkah（步驟說明）",
+        "kalimat imbauan／ajakan（勸導、邀約句，可用 ayo, mari）",
+        "kata ulang（重疊詞，用連字號）",
+        "puisi（詩）"
+      ],
+      "vocabulary": [
+        {
+          "id": "lingkungan",
+          "zh": "環境",
+          "syllables": "ling-kung-an",
+          "source": "textbook"
+        },
+        {
+          "id": "daur ulang",
+          "zh": "回收再利用",
+          "syllables": "da-ur u-lang",
+          "source": "textbook"
+        },
+        {
+          "id": "sampah",
+          "zh": "垃圾",
+          "syllables": "sam-pah",
+          "source": "textbook"
+        },
+        {
+          "id": "plastik",
+          "zh": "塑膠",
+          "syllables": "plas-tik",
+          "source": "textbook"
+        },
+        {
+          "id": "kemasan",
+          "zh": "包裝",
+          "syllables": "ke-ma-san",
+          "source": "textbook"
+        },
+        {
+          "id": "pilah",
+          "zh": "分類",
+          "syllables": "pi-lah",
+          "source": "textbook"
+        },
+        {
+          "id": "bata",
+          "zh": "磚",
+          "syllables": "ba-ta",
+          "source": "textbook"
+        },
+        {
+          "id": "ramah lingkungan",
+          "zh": "環保的",
+          "syllables": "ra-mah ling-kung-an",
+          "source": "textbook"
+        },
+        {
+          "id": "banjir",
+          "zh": "洪水",
+          "syllables": "ban-jir",
+          "source": "textbook"
+        },
+        {
+          "id": "kalimat imbauan",
+          "zh": "勸導句",
+          "syllables": "ka-li-mat im-ba-u-an",
+          "source": "textbook"
+        },
+        {
+          "id": "kata ulang",
+          "zh": "重疊詞",
+          "syllables": "ka-ta u-lang",
+          "source": "textbook"
+        },
+        {
+          "id": "puisi",
+          "zh": "詩",
+          "syllables": "pu-i-si",
+          "source": "textbook"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "Jagalah kebersihan lingkungan!",
+          "zh": "請維護環境整潔！",
+          "syllables": "ja-ga-lah ke-ber-si-han ling-kung-an",
+          "source": "textbook"
+        },
+        {
+          "id": "Ayo, bekerja bakti membersihkan kelas!",
+          "zh": "來吧，一起打掃教室！",
+          "syllables": "a-yo be-ker-ja bak-ti mem-ber-sih-kan ke-las",
+          "source": "textbook"
+        },
+        {
+          "id": "Mari, kawan, sisihkan sampah!",
+          "zh": "朋友們，來把垃圾分開放！",
+          "syllables": "ma-ri ka-wan si-sih-kan sam-pah",
+          "source": "textbook"
+        },
+        {
+          "id": "Buanglah sampah di tempatnya saja!",
+          "zh": "請把垃圾丟在垃圾桶裡！",
+          "syllables": "bu-ang-lah sam-pah di tem-pat-nya sa-ja",
+          "source": "textbook"
+        },
+        {
+          "id": "Anak-anak sedang belajar.",
+          "zh": "孩子們正在學習。（kata ulang 例句）",
+          "syllables": "a-nak-a-nak se-dang be-la-jar",
+          "source": "textbook"
+        }
+      ]
+    },
+    {
+      "id": "sd2-bab8",
+      "grade": 2,
+      "bab": 8,
+      "title": "Hobi yang Jadi Prestasi",
+      "titleZh": "成為成就的興趣",
+      "pages": "155-172",
+      "tujuanPembelajaran": "Setelah mempelajari bab ini, kamu akan mengenal tentang hobi. Kamu juga akan memahami instruksi pembuatan origami dan membaca kalimat berisi kata-kata yang sering kamu temui sehari-hari. Selain itu, kamu akan dapat menulis teks yang menceritakan tentang hobimu.",
+      "theme": "興趣：摺紙 origami 指令、故事〈Aku Bisa Jadi Juara〉（Lani 畫畫得獎）、學校社團簡介 brosur。",
+      "languageFocus": [
+        "instruksi（指令）",
+        "kata penghubung dan / tetapi",
+        "brosur（簡介傳單）資訊",
+        "寫作：介紹自己的興趣（六句）"
+      ],
+      "vocabulary": [
+        {
+          "id": "hobi",
+          "zh": "興趣",
+          "syllables": "ho-bi",
+          "source": "textbook"
+        },
+        {
+          "id": "prestasi",
+          "zh": "成就",
+          "syllables": "pres-ta-si",
+          "source": "textbook"
+        },
+        {
+          "id": "origami",
+          "zh": "摺紙",
+          "syllables": "o-ri-ga-mi",
+          "source": "textbook"
+        },
+        {
+          "id": "instruksi",
+          "zh": "指令",
+          "syllables": "in-struk-si",
+          "source": "textbook"
+        },
+        {
+          "id": "kursus",
+          "zh": "課程、補習",
+          "syllables": "kur-sus",
+          "source": "textbook"
+        },
+        {
+          "id": "ilustrator",
+          "zh": "插畫家",
+          "syllables": "i-lus-tra-tor",
+          "source": "textbook"
+        },
+        {
+          "id": "ilustrasi",
+          "zh": "插圖",
+          "syllables": "i-lus-tra-si",
+          "source": "textbook"
+        },
+        {
+          "id": "brosur",
+          "zh": "簡介傳單",
+          "syllables": "bro-sur",
+          "source": "textbook"
+        },
+        {
+          "id": "kata penghubung",
+          "zh": "連接詞",
+          "syllables": "ka-ta peng-hu-bung",
+          "source": "textbook"
+        },
+        {
+          "id": "juara",
+          "zh": "冠軍、優勝者",
+          "syllables": "ju-a-ra",
+          "source": "textbook"
+        },
+        {
+          "id": "tekun",
+          "zh": "勤奮的",
+          "syllables": "te-kun",
+          "source": "textbook"
+        },
+        {
+          "id": "putus asa",
+          "zh": "灰心、放棄",
+          "syllables": "pu-tus a-sa",
+          "source": "textbook"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "Hobi adalah kegiatan yang kamu sukai.",
+          "zh": "興趣是你喜歡做的活動。",
+          "syllables": "ho-bi a-da-lah ke-gi-a-tan yang ka-mu su-kai",
+          "source": "textbook"
+        },
+        {
+          "id": "Origami adalah seni melipat kertas dari Jepang.",
+          "zh": "摺紙是來自日本的摺紙藝術。",
+          "syllables": "o-ri-ga-mi a-da-lah se-ni me-li-pat ker-tas da-ri je-pang",
+          "source": "textbook"
+        },
+        {
+          "id": "Hasil gambar Lani makin bagus dan rapi.",
+          "zh": "Lani 的畫越來越好、越來越整齊。",
+          "syllables": "ha-sil gam-bar la-ni ma-kin ba-gus dan ra-pi",
+          "source": "textbook"
+        },
+        {
+          "id": "Lani sedih, tetapi tidak putus asa.",
+          "zh": "Lani 很難過，但沒有灰心。",
+          "syllables": "la-ni se-dih te-ta-pi ti-dak pu-tus a-sa",
+          "source": "textbook"
+        },
+        {
+          "id": "Jika ditekuni, hobi bisa menjadi prestasi.",
+          "zh": "如果專心投入，興趣可以成為成就。",
+          "syllables": "ji-ka di-te-ku-ni ho-bi bi-sa men-ja-di pres-ta-si",
+          "source": "textbook"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "beats": [
+    {
+      "id": "teach",
+      "labelZh": "學習",
+      "difficulty": 0,
+      "penalty": false,
+      "minutes": 3,
+      "covers": ["K1", "K2"]
+    },
+    {
+      "id": "practise",
+      "labelZh": "練習",
+      "difficulty": 1,
+      "penalty": true,
+      "minutes": 5,
+      "covers": ["K1", "K2", "K3"]
+    },
+    {
+      "id": "boss",
+      "labelZh": "發音與綜合關卡",
+      "difficulty": 2,
+      "penalty": true,
+      "minutes": 4,
+      "covers": ["K2", "K3", "K4"]
+    }
+  ],
+  "passThreshold": 0.8
+}

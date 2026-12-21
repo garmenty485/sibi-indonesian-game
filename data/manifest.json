@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "curriculum": "Kurikulum Merdeka — Bahasa Indonesia SD (Buku Siswa, Pusat Perbukuan Kemendikbud/Kemendikdasmen)",
+  "grades": [
+    {
+      "grade": 1,
+      "levelLabel": "Kelas 1",
+      "file": "grades/sd1.json",
+      "bookTitle": "Bahasa Indonesia: Aku Bisa!",
+      "babCount": 8
+    },
+    {
+      "grade": 2,
+      "levelLabel": "Kelas 2",
+      "file": "grades/sd2.json",
+      "bookTitle": "Bahasa Indonesia: Keluargaku Unik",
+      "babCount": 8
+    },
+    {
+      "grade": 3,
+      "levelLabel": "Kelas 3",
+      "file": "grades/sd3.json",
+      "bookTitle": "Bahasa Indonesia: Kawan Seiring",
+      "babCount": 4
+    }
+  ],
+  "futureGrades": [
+    {
+      "grade": 4,
+      "book": "Bahasa Indonesia: Lihat Sekitar",
+      "titleZh": "《環顧四周》",
+      "status": "planned",
+      "locked": true
+    },
+    {
+      "grade": 5,
+      "book": "Bahasa Indonesia: Bergerak Bersama",
+      "titleZh": "一起前行",
+      "status": "planned",
+      "locked": true
+    },
+    {
+      "grade": 6,
+      "book": "Bahasa Indonesia: Anak-Anak yang Mengubah Dunia",
+      "titleZh": "改變世界的孩子們",
+      "status": "planned",
+      "locked": true
+    }
+  ]
+}
